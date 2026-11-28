@@ -35,11 +35,15 @@ def altura_inferior_media(lista_nomes, lista_idade, lista_altura):
             
     return lista_nome_inferior_media, lista_altura_inferior_media
 
+def mostrar_alunos(lista_de_nomes,lista_de_alturas):
+    print('MAIORES DE 13 ANOS COM ALTURA ABAIXO DA MÉDIA')
+    for index,nomes in enumerate(lista_de_nomes):
+        print(f'{nomes} ------------ {lista_de_alturas[index]}')
+
 def main():
     lista_nome,lista_idade,lista_altura = montar_lista()
     lista_nome_inferior_media, lista_altura_inferior_media = altura_inferior_media(lista_nome,lista_idade,lista_altura)
-    print(lista_nome_inferior_media)
-    print(lista_altura_inferior_media)
+    mostrar_alunos(lista_nome_inferior_media,lista_altura_inferior_media)
 
 
 if __name__ == '__main__':
