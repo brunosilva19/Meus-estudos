@@ -65,11 +65,13 @@ def main():
     menor = minimo(lista)
     maior = maximo(lista)
     lista_soma = soma(lista)
-    print(len)
-    print(contrario)
-    print(menor)
-    print(maior)
-    print(lista_soma)
+    print('=' * 40)
+    print(f'Comprimento de lista = {len}')
+    print(f'Lista ao contrario = {contrario}')
+    print(f'menor número da lista = {menor}')
+    print(f'O maior número da lista = {maior}')
+    print(f'A soma da lista é = {lista_soma}')
+    print('=' * 40)
     
 if __name__ == '__main__':
     main()

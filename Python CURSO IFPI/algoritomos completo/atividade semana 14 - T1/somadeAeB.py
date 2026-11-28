@@ -25,9 +25,9 @@ def montar_lista_c(lista_a, lista_b):
 def main():
     lista_a, lista_b = encher_listas()
     lista_c = montar_lista_c(lista_a, lista_b)
-    print(lista_a)
-    print(lista_b)
-    print(lista_c)
+    print(f'Essa é a litara A = {lista_a}')
+    print(f'Essa é a litara B = {lista_b}')
+    print(f'Essa é a litara C = {lista_c}')
     
 if __name__=='__main__':
     main()

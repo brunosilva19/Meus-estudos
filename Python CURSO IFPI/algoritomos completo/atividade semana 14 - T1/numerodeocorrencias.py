@@ -32,7 +32,7 @@ def main():
     lista = criar_lista()
     valor = valor_numero()
     quantidade = contador_vezes(lista, valor)
-    print(quantidade)
+    print(f'O valor {valor} aparece  {quantidade} na lista')
     
 if __name__=='__main__':
     main()
