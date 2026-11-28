@@ -1,3 +1,9 @@
+'''Um time de basquete possui 12 jogadores. Deseja-se um programa que, dado o nome e a altura
+dos jogadores, determine:
+a. o nome e a altura do jogador mais alto;
+b. a média de altura do time;
+c. os jogadores com altura superior à média, listando o nome e a altura de cada um.'''
+
 def receber_dados():
     nome_jogador = input('Digite nome do jogador: ').strip()
     altura_jogador = float(input('Digite a altura do jogador: '))
@@ -44,7 +50,7 @@ def acima_da_media(nomes_jogadores, alturas_jogadores):
 def imprimir_jogadores_acima_da_media(nomes_acima_da_media, alturas_acima_da_media):
     print('JOGADORES MAIS ALTOS QUE A MÉDIA DO TIME')
     for indice in range(len(nomes_acima_da_media)):
-        print(f'{nomes_acima_da_media[indice]} --------- {alturas_acima_da_media[indice]:.2f}m')
+        print(f'{nomes_acima_da_media[indice]} --------- {alturas_acima_da_media[indice]:.2f} m')
 
 def main():
     nomes_jogadores, alturas_jogadores = encher_lista()
@@ -53,10 +59,9 @@ def main():
     nomes_acima_da_media, alturas_acima_da_media = acima_da_media(nomes_jogadores, alturas_jogadores)
     
     print('JOGADOR MAIS ALTO DO TIME')
-    print(nome_jogador_mais_alto)
-    print(f'{maior_altura:.2f}')
+    print(f'{nome_jogador_mais_alto} --------- {maior_altura:.2f} m')
     print('ALTURA MÉDIA DO TIME')
-    print(f'{altura_media:.2f}')
+    print(f'{altura_media:.2f} m')
     imprimir_jogadores_acima_da_media(nomes_acima_da_media, alturas_acima_da_media)
 
 
